@@ -4,6 +4,11 @@ A modern, production-ready weather web application built with **HTML5, CSS3, and
 
 ---
 
+## 🌐 Live Demo
+
+👉 **[View Live Site](https://akshay42github.github.io/PRODIGY_WD_05/)**
+
+
 ## ✨ Features
 
 - 🌍 **Geolocation** — Automatically detect your current location
